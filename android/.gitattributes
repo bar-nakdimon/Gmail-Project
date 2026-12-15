@@ -1,0 +1,3 @@
+app/src/test/**/*.java linguist-detectable=false
+app/src/androidTest/**/*.java linguist-detectable=false
+app/src/main/java/com/example/app/api/*.java linguist-detectable=false
